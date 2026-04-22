@@ -1,0 +1,21 @@
+{
+  "header": {
+    "tipo": "standard",
+    "empresa": "Mi Empresa S.A.",
+    "titulo": "Usuarios y Roles",
+    "periodo": "Enero 2025",
+    "elaborado_por": "Sistema Automático"
+  },
+  "body": [
+    {
+      "tipo": "query_table",
+      "titulo": "Listado de Usuarios y Roles",
+      "query_id": "010_Pacientes",
+      "params": {}
+    }
+  ],
+  "footer": {
+    "tipo": "legal",
+    "texto_legal": "Información confidencial. Prohibida su reproducción."
+  }
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  body { font-family: Arial; margin: 40px; line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+  th, td { border: 1px solid #666; padding: 10px; text-align: left; }
+  th { background: #1e40af; color: white; }
+  .footer { position: fixed; bottom: 30px; left: 0; right: 0; text-align: center; font-size: 10px; color: #666; }
+</style>
+</head>
+<body>
+  {{ header | safe }}
+  {{ contenido | safe }}
+  <div class="footer">
+    {{ footer | safe }} | Generado: {{ hoy }} | Página <span class="pageNumber"></span>
+  </div>
+</body></html>

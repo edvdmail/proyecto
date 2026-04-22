@@ -1,0 +1,20 @@
+{% if titulo %}<h3>{{ titulo }}</h3>{% endif %}
+<table>
+    <thead>
+        <tr>
+            {% for col in columnas %}
+            <th>{{ col }}</th>
+            {% endfor %}
+        </tr>
+    </thead>
+    <tbody>
+        {% for fila in datos %}
+        <tr>
+            {% for valor in fila %}
+            <td>{{ valor }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+<p><small>Consulta ejecutada: {{ ahora }}</small></p>
